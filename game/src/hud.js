@@ -90,7 +90,7 @@ export function drawHud(ctx, game) {
   }
   ctx.fillStyle = '#ffe9a8';
   ctx.font = '15px Georgia, serif';
-  ctx.fillText('SHIFT: dash', 150, 748);
+  ctx.fillText('SHIFT: burst of speed', 150, 748);
 
   // Bottom-right: farmer suspicion, labelled so it reads at a glance.
   const f = game.farmer;
